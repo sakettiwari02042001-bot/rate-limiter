@@ -1,3 +1,4 @@
+
 class RateLimitRequest {
     constructor(userId) {
         if (!userId || typeof userId !== 'string') {
@@ -6,3 +7,5 @@ class RateLimitRequest {
         this.userId = userId;
     }
 }
+
+module.exports = RateLimitRequest;
